@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TerrifiX Web - Emergency Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🚨 TerrifiX Web</h1>
+        <p>Emergency voice detection using AI. Speak "help", "madad", scream, etc.</p>
+        
+        <div class="controls">
+            <button id="startBtn" class="btn btn-start">🎤 Start Listening</button>
+            <button id="stopBtn" class="btn btn-stop" disabled>⏹️ Stop</button>
+        </div>
+
+        <div class="status-panel">
+            <div id="status" class="status idle">Status: Ready</div>
+        </div>
+
+        <div class="metrics">
+            <div class="metric">
+                <label>Intensity (dB)</label>
+                <span id="intensityVal">-∞ dB</span>
+            </div>
+            <div class="metric">
+                <label>Last Text</label>
+                <span id="recognizedText">-</span>
+            </div>
+        </div>
+
+        <div class="alert-section">
+            <h3>🚨 Alerts History</h3>
+            <ul id="alertsList"></ul>
+        </div>
+
+        <div class="debug">
+            <details>
+                <summary>Debug Info</summary>
+                <pre id="debugInfo"></pre>
+            </details>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

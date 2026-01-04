@@ -1,0 +1,6 @@
+Flask
+numpy>=1.26.0
+scipy>=1.13.0
+librosa>=0.10.1
+vosk>=0.3.45
+soundfile>=0.12.1
